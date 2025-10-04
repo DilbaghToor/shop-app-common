@@ -7,6 +7,5 @@ export const errorHandler: ErrorRequestHandler  = (err: Error, req: Request, res
          return;
 
     }
-
-    res.status(500).json({ errors: [{ message: 'something went wrong'}]});
-}
+    throw new Error(err.message.toString())
+9}
