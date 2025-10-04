@@ -17,3 +17,4 @@ const requireAuth = (req, res, next) => __awaiter(void 0, void 0, void 0, functi
     next();
 });
 exports.requireAuth = requireAuth;
+//# sourceMappingURL=require-auth.js.map

@@ -12,3 +12,4 @@ class NotAuthorizedError extends custom_error_1.CustomError {
     }
 }
 exports.NotAuthorizedError = NotAuthorizedError;
+//# sourceMappingURL=not-authorized-error.js.map

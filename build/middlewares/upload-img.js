@@ -15,3 +15,4 @@ const storage = multer_1.default.diskStorage({
 });
 const upload = (0, multer_1.default)({ storage }).array('image');
 exports.uploadImages = upload;
+//# sourceMappingURL=upload-img.js.map

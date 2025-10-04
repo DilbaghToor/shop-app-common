@@ -15,5 +15,6 @@ export * from './errors/request-validator-error';
 
 
 
-export * from './constants/auth/user.interface'
+export * from './constants/auth/user.interface';
+export * from './services/authentication.service';
 

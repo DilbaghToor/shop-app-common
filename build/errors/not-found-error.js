@@ -12,3 +12,4 @@ class NotFoundError extends custom_error_1.CustomError {
     }
 }
 exports.NotFoundError = NotFoundError;
+//# sourceMappingURL=not-found-error.js.map

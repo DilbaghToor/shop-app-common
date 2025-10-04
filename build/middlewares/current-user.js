@@ -20,3 +20,4 @@ const currentUser = (req, res, next) => {
     next();
 };
 exports.currentUser = currentUser;
+//# sourceMappingURL=current-user.js.map

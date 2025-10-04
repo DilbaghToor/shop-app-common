@@ -9,3 +9,4 @@ const errorHandler = (err, req, res, next) => {
     res.status(500).json({ errors: [{ message: 'something went wrong' }] });
 };
 exports.errorHandler = errorHandler;
+//# sourceMappingURL=error-handler.js.map

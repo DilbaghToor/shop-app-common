@@ -12,3 +12,4 @@ class DatabaseConnectionError extends custom_error_1.CustomError {
     }
 }
 exports.DatabaseConnectionError = DatabaseConnectionError;
+//# sourceMappingURL=database-connection-error.js.map
