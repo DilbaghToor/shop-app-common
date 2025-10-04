@@ -10,7 +10,7 @@ declare global {
   namespace Express {
     interface Request {
       currentUser?: JwtPayload;
-      
+
       session?: {
         jwt?: string;
       };
@@ -18,24 +18,19 @@ declare global {
   }
 }
 
-export const currentUser = (
-  req: Request,
-  res: Response,
-  next: NextFunction
-) => {
-  if (!req.session?.jwt) {
-    return next();
-  }
+export const currentUser = (jwt_key: string) => {
+  return (req: Request, res: Response, next: NextFunction) => {
+    if (!req.session?.jwt) {
+      return next();
+    }
 
-  try {
-    const payload = jwt.verify(
-      req.session?.jwt,
-      process.env.JWT_KEY!
-    ) as JwtPayload;
-    req.currentUser = payload;
-  } catch (err) {
-    return next(err);
-  }
+    try {
+      const payload = jwt.verify(req.session.jwt, jwt_key) as JwtPayload;
+      req.currentUser = payload;
+    } catch (err) {
+      return next(err);
+    }
 
-  next();
+    next();
+  };
 };

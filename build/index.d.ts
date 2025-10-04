@@ -11,3 +11,4 @@ export * from './errors/not-found-error';
 export * from './errors/request-validator-error';
 export * from './constants/auth/user.interface';
 export * from './services/authentication.service';
+export * from './constants/globals';
