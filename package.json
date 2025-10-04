@@ -1,5 +1,5 @@
 {
-  "name": "@shoppingapp/common",
+  "name": "@shoppingappcart/common",
   "version": "1.0.24",
   "description": "",
   "main": "./build/index.js",
