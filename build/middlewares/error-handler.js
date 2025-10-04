@@ -7,7 +7,8 @@ const errorHandler = (err, req, res, next) => {
         res.status(err.statusCode).json({ errors: err.generateErrors() });
         return;
     }
-    res.status(500).json({ errors: [{ message: 'something went wrong' }] });
+    throw new Error(err.message.toString());
+    9;
 };
 exports.errorHandler = errorHandler;
 //# sourceMappingURL=error-handler.js.map
