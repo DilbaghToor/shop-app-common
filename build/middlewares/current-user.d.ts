@@ -13,4 +13,4 @@ declare global {
         }
     }
 }
-export declare const currentUser: (req: Request, res: Response, next: NextFunction) => void;
+export declare const currentUser: (jwt_key: string) => (req: Request, res: Response, next: NextFunction) => void;

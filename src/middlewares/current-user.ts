@@ -2,18 +2,10 @@ import { Request, Response, NextFunction } from "express";
 import jwt from "jsonwebtoken";
 
 declare global {
-  interface JwtPayload {
-    email: string;
-    userId: string;
-  }
-
   namespace Express {
-    interface Request {
-      currentUser?: JwtPayload;
-
-      session?: {
-        jwt?: string;
-      };
+    interface Req extends Request {
+      currentUser?: any;
+      session?: any,
     }
   }
 }
