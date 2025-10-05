@@ -1,9 +1,15 @@
 import { Request, Response, NextFunction } from "express";
 declare global {
+    interface JwtPayload {
+        email: string;
+        userId: string;
+    }
     namespace Express {
-        interface Req extends Request {
-            currentUser?: any;
-            session?: any;
+        interface Request {
+            currentUser?: JwtPayload;
+            session?: {
+                jwt?: string;
+            };
         }
     }
 }
