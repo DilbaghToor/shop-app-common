@@ -18,6 +18,7 @@ export class AuthenticationService {
     }
 
     async pwdCompare(storedPassword: string, suppliedPassword: string) {
+
         const [hashedPassword, salt ] = storedPassword.split('.');
 
         const buf = (await scryptAsync(suppliedPassword, salt, 64)) as Buffer
