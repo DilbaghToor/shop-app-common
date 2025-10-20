@@ -29,4 +29,5 @@ __exportStar(require("./errors/request-validator-error"), exports);
 __exportStar(require("./constants/auth/user.interface"), exports);
 __exportStar(require("./services/authentication.service"), exports);
 __exportStar(require("./constants/globals"), exports);
+__exportStar(require("./constants/seller/product.interfaces"), exports);
 //# sourceMappingURL=index.js.map
