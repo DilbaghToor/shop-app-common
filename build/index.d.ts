@@ -3,6 +3,7 @@ export * from './middlewares/require-auth';
 export * from './middlewares/error-handler';
 export * from './middlewares/upload-img';
 export * from './middlewares/validation-request';
+export * from './middlewares/uploader';
 export * from './errors/bad-request-error';
 export * from './errors/database-connection-error';
 export * from './errors/custom-error';

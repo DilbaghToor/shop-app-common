@@ -20,6 +20,7 @@ __exportStar(require("./middlewares/require-auth"), exports);
 __exportStar(require("./middlewares/error-handler"), exports);
 __exportStar(require("./middlewares/upload-img"), exports);
 __exportStar(require("./middlewares/validation-request"), exports);
+__exportStar(require("./middlewares/uploader"), exports);
 __exportStar(require("./errors/bad-request-error"), exports);
 __exportStar(require("./errors/database-connection-error"), exports);
 __exportStar(require("./errors/custom-error"), exports);

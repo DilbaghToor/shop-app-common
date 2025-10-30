@@ -4,6 +4,11 @@ declare global {
         email: string;
         userId: string;
     }
+    interface Req extends Request {
+        session?: any;
+        currentUser?: any;
+        uploaderError?: Error;
+    }
     namespace Express {
         interface Request {
             currentUser?: JwtPayload;
