@@ -33,7 +33,7 @@ export class Uploader {
         }
     })
 
-    public defaultUploadDir = "/upload";
+    public defaultUploadDir = "upload/";
 
     constructor(public uploadDir?: string) {}
 
