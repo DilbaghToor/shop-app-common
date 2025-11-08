@@ -19,5 +19,7 @@ export * from './errors/request-validator-error';
 export * from './constants/auth/user.interface';
 export * from './services/authentication.service';
 export * from './constants/globals';
-export * from './constants/seller/product.interfaces'
+export * from './constants/seller/product.interfaces';
+export * from './constants/buyer/cart-product.interfaces';
+export * from './constants/buyer/cart.interfaces';
 
