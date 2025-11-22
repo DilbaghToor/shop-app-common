@@ -8,9 +8,9 @@ declare global {
   }
 
   interface Req extends Request {
-    session?: any,
-    currentUser?: any,
-    uploaderError?: Error
+    session?: any;
+    currentUser?: any;
+    uploaderError?: Error;
   }
 
   namespace Express {
